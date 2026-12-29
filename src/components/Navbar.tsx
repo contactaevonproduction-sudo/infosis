@@ -159,7 +159,7 @@ export const Navbar: React.FC<NavbarProps> = ({
 
         <div className="relative mx-auto flex w-full max-w-[1120px] flex-col items-start justify-between gap-4 border-t border-white/10 pt-6 sm:flex-row sm:items-center">
           <p className="text-sm text-[#FBF7F2]/65">
-            birajdasofc1@gmail.com · +91 8812975239
+            helloinfosiss@gmail.com · +91 8812975239 · @infosis.dev
           </p>
           <a
             href="https://wa.me/918812975239?text=Hi%20Biraj%2C%20I%20visited%20INFOSIS%20and%20would%20like%20to%20discuss%20a%20software%2C%20website%2C%20app%2C%20or%20SaaS%20project."

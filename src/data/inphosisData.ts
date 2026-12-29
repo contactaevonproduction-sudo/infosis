@@ -582,7 +582,9 @@ export const CONTACT_INFO = {
   whatsappNumber: '918812975239',
   whatsappDefaultUrl:
     'https://wa.me/918812975239?text=Hi%20Biraj%2C%20I%20visited%20INFOSIS%20and%20would%20like%20to%20discuss%20a%20software%2C%20website%2C%20app%2C%20or%20SaaS%20project.',
-  email: 'birajdasofc1@gmail.com',
+  email: 'helloinfosiss@gmail.com',
+  instagramHandle: 'infosis.dev',
+  instagramUrl: 'https://www.instagram.com/infosis.dev/',
 } as const;
 
 export const PROJECT_TYPES = [
@@ -674,6 +676,6 @@ export const FAQ_ITEMS: AccordionItem[] = [
   {
     num: '06',
     title: 'How can I start my project or request a quote?',
-    body: 'Message Biraj Das directly on WhatsApp at +91 8812975239, call the same number, or email birajdasofc1@gmail.com to get a tailored project quote.',
+    body: 'Message Biraj Das directly on WhatsApp at +91 8812975239, call the same number, email helloinfosiss@gmail.com, or DM @infosis.dev on Instagram to get a tailored project quote.',
   },
 ];

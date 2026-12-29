@@ -492,13 +492,13 @@ export const StoryFaqFooter: React.FC<StoryFaqFooterProps> = ({
               </div>
             </div>
 
-            {/* Social / Quick redirect icons pointing to WhatsApp +91 8812975239 */}
-            <div className="mt-6 flex items-center gap-3">
+            {/* Social links: Instagram @infosis.dev & WhatsApp +91 8812975239 */}
+            <div className="mt-6 flex flex-wrap items-center gap-3">
               <a
-                href={CONTACT_INFO.whatsappDefaultUrl}
+                href={CONTACT_INFO.instagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Message on WhatsApp"
+                aria-label="Instagram @infosis.dev"
                 className="flex h-11 w-11 items-center justify-center rounded-full border border-white/18 bg-white/5 text-[#FBF7F2] transition-all duration-300 hover:border-[#FF7A2F]/60 hover:bg-[#FF6B1A]/20 hover:text-[#FFB07C] hover:shadow-[0_0_20px_rgba(255,107,26,0.3)]"
               >
                 <Instagram className="h-4 w-4" />
@@ -511,6 +511,14 @@ export const StoryFaqFooter: React.FC<StoryFaqFooterProps> = ({
                 className="flex h-11 w-11 items-center justify-center rounded-full border border-[#FF7A2F]/45 bg-[#E64A0F]/15 text-[#FFB07C] transition-all duration-300 hover:border-[#FF7A2F] hover:bg-[#E64A0F] hover:text-white hover:shadow-[0_0_24px_rgba(255,107,26,0.45)]"
               >
                 <MessageCircle className="h-4 w-4" />
+              </a>
+              <a
+                href={CONTACT_INFO.instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="ml-1 text-sm font-medium text-[#FBF7F2]/68 transition-colors hover:text-[#FFB07C]"
+              >
+                @{CONTACT_INFO.instagramHandle}
               </a>
             </div>
           </div>
