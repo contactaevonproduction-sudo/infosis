@@ -168,7 +168,16 @@ export const HeroIntro: React.FC<HeroIntroProps> = ({
             />
             <img
               src={beat.image}
-              alt={`INFOSIS studio portrait — ${beat.line1}`}
+              alt={
+                [
+                  'Biraj Das, founder of Infosis web development and mobile app agency in Assam, India',
+                  'Biraj Das at Infosis studio desk building custom business websites and Android apps',
+                  'Infosis software developer coding web and mobile applications on laptop',
+                  'Biraj Das leading full-stack web, e-commerce, and SaaS development at Infosis',
+                ][idx] ?? `Infosis web and mobile app development studio — ${beat.line1}`
+              }
+              decoding="async"
+              fetchPriority={idx === 0 ? 'high' : 'auto'}
               referrerPolicy="no-referrer"
               className={`h-full w-full ${beat.imageClass} transition-transform duration-[1100ms] ease-out`}
               style={{

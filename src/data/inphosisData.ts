@@ -28,7 +28,7 @@ export const HERO_BEATS: HeroBeat[] = [
     line2Prefix: 'We build',
     scriptWord: 'products',
     description:
-      'Custom websites, Android & iOS apps, e-commerce platforms, POS billing software, and scalable SaaS solutions built for modern businesses.',
+      'Custom business websites, e-commerce platforms, Android & iOS mobile apps, POS software, and SaaS built by Infosis for Assam & India.',
     image: PORTRAITS.main,
     imageClass: 'object-cover object-[center_18%]',
     ctaLabel: 'Start Your Project',
@@ -275,13 +275,13 @@ export const EXPERTISE_ITEMS: AccordionItem[] = [
     num: '01',
     title: 'Web, E-commerce & UI/UX Design',
     lead: 'How do we make every screen effortless?',
-    body: 'We craft fast, responsive Website Development, E-commerce Website & Applications, UI/UX Design systems, and Admin Panel & Dashboard Development tailored to your brand and operational flow.',
+    body: 'We craft fast custom business website development, e-commerce website development, UI/UX design systems, and admin dashboards built for businesses in Guwahati, Assam, and across India.',
   },
   {
     num: '02',
     title: 'Mobile Apps, Food Delivery & POS',
     lead: 'Android, iOS, or full ecosystem?',
-    body: 'From Android App Development and iOS App Development to multi-app Food Delivery Applications and offline-ready POS & Billing Software, we build reliable software engineered for everyday speed.',
+    body: 'As an Android app development company serving Assam and India, we build Android & iOS mobile apps, food delivery suites, and offline-ready POS & billing software engineered for everyday speed.',
   },
   {
     num: '03',
@@ -651,7 +651,7 @@ export const FAQ_ITEMS: AccordionItem[] = [
   {
     num: '01',
     title: 'What kind of software does INFOSIS build?',
-    body: 'We build custom websites, Android & iOS mobile apps, e-commerce applications, food delivery apps, POS & billing software, SaaS products, AI-powered apps, business management systems, and admin panels.',
+    body: 'Infosis builds custom business websites, e-commerce website development, Android & iOS mobile apps, food delivery apps, POS & billing software, SaaS products, AI-powered apps, business management systems, and admin panels.',
   },
   {
     num: '02',
@@ -661,7 +661,7 @@ export const FAQ_ITEMS: AccordionItem[] = [
   {
     num: '03',
     title: 'Do you build both Android and iOS apps?',
-    body: 'Yes. We develop Android apps, iOS apps, and cross-platform mobile applications paired with scalable cloud APIs and web-based admin dashboards.',
+    body: 'Yes. As a mobile app development agency serving Umrangso, Guwahati, Assam, and nationwide businesses across India, we build Android, iOS, and cross-platform apps paired with scalable cloud APIs and web admin dashboards.',
   },
   {
     num: '04',
@@ -676,6 +676,6 @@ export const FAQ_ITEMS: AccordionItem[] = [
   {
     num: '06',
     title: 'How can I start my project or request a quote?',
-    body: 'Message Biraj Das directly on WhatsApp at +91 8812975239, call the same number, email helloinfosiss@gmail.com, or DM @infosis.dev on Instagram to get a tailored project quote.',
+    body: 'Message Biraj Das directly on WhatsApp at +91 8812975239, call the same number, email helloinfosiss@gmail.com, or DM @infosis.dev on Instagram. We work with businesses in Umrangso, Guwahati, Assam, and across India.',
   },
 ];

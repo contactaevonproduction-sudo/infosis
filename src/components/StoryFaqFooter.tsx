@@ -177,7 +177,9 @@ export const StoryFaqFooter: React.FC<StoryFaqFooterProps> = ({
               <div className="aspect-[4/5] w-full overflow-hidden rounded-lg bg-[#181512]">
                 <img
                   src={PORTRAITS.profile}
-                  alt="Monochrome editorial portrait"
+                  alt="Biraj Das, website developer in Assam and founder of Infosis, monochrome portrait"
+                  loading="lazy"
+                  decoding="async"
                   referrerPolicy="no-referrer"
                   className="h-full w-full object-cover object-[center_18%] grayscale contrast-115"
                 />
@@ -189,7 +191,9 @@ export const StoryFaqFooter: React.FC<StoryFaqFooterProps> = ({
               <div className="aspect-[4/5] w-full overflow-hidden rounded-lg bg-[#2a1006]">
                 <img
                   src={PORTRAITS.main}
-                  alt="INFOSIS founder studio portrait in warm orange light"
+                  alt="Biraj Das, founder of Infosis web and mobile app development agency serving Guwahati, Assam, and India"
+                  loading="lazy"
+                  decoding="async"
                   referrerPolicy="no-referrer"
                   className="h-full w-full object-cover object-[center_18%]"
                 />
@@ -230,10 +234,11 @@ export const StoryFaqFooter: React.FC<StoryFaqFooterProps> = ({
 
             <div className="mt-6 space-y-4 text-[16px] leading-[1.7] text-[#3a322c]">
               <p>
-                INFOSIS is a software development studio led by Biraj Das,
-                focused on building dependable websites, Android and iOS apps,
-                POS systems, and scalable SaaS products without unnecessary
-                agency clutter.
+                Infosis is a web development &amp; mobile app development agency
+                led by Biraj Das, serving businesses in Umrangso, Guwahati,
+                Assam, and across India with custom business websites,
+                e-commerce stores, Android and iOS apps, POS systems, and
+                scalable SaaS products.
               </p>
               <p>
                 Every project follows the same clear rhythm: understand the
@@ -350,7 +355,9 @@ export const StoryFaqFooter: React.FC<StoryFaqFooterProps> = ({
             <div className="relative h-[204px] w-[204px] overflow-hidden rounded-full border border-[#FF944D]/45 bg-[#c93808] shadow-[0_24px_60px_rgba(255,94,26,0.3)] sm:h-[232px] sm:w-[232px]">
               <img
                 src={PORTRAITS.contact}
-                alt="INFOSIS founder portrait"
+                alt="Biraj Das, founder of Infosis — contact for web development and mobile app development in Assam and India"
+                loading="lazy"
+                decoding="async"
                 referrerPolicy="no-referrer"
                 className="h-full w-full scale-[1.06] object-cover object-[center_top]"
               />
@@ -389,8 +396,8 @@ export const StoryFaqFooter: React.FC<StoryFaqFooterProps> = ({
 
             <p className="mt-6 max-w-[48ch] text-[15px] leading-[1.65] text-[#FBF7F2]/72">
               Build Your Website. Develop Your App. Launch Your SaaS. Reach out
-              directly for custom software development, POS systems, or a
-              tailored project quote.
+              to Infosis for custom website development, Android &amp; mobile
+              app development, or a tailored quote anywhere in Assam &amp; India.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3.5">

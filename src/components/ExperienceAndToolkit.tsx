@@ -144,7 +144,9 @@ export const ExperienceAndToolkit: React.FC = () => {
             <div className="aspect-[16/9] w-full overflow-hidden">
               <img
                 src={PORTRAITS.laptopCenter}
-                alt="INFOSIS founder working behind laptop in orange-lit studio"
+                alt="Biraj Das of Infosis developing custom websites, e-commerce platforms, and mobile apps in Assam, India"
+                loading="lazy"
+                decoding="async"
                 referrerPolicy="no-referrer"
                 className="exp-photo-parallax h-full w-full object-cover object-[center_20%]"
               />
